@@ -142,8 +142,7 @@
     linear-gradient(rgba(56, 189, 248, 0.06) 1px, transparent 1px),
     linear-gradient(90deg, rgba(56, 189, 248, 0.06) 1px, transparent 1px);
   background-size: 28px 28px;
-  mask-image: radial-gradient(circle at 50% 45%, rgba(0, 0, 0, 0.9) 25%, transparent 85%);
-  -webkit-mask-image: radial-gradient(circle at 50% 45%, rgba(0, 0, 0, 0.9) 25%, transparent 85%);
+  opacity: 0.55;
 }
 
 .dev-portrait-light-left {
@@ -152,8 +151,7 @@
   left: -35px;
   width: 140px;
   height: 60%;
-  background: radial-gradient(circle, rgba(0, 229, 255, 0.28), transparent 70%);
-  filter: blur(18px);
+  background: radial-gradient(circle, rgba(0, 229, 255, 0.25), transparent 70%);
 }
 
 .dev-portrait-light-right {
@@ -162,8 +160,7 @@
   right: -35px;
   width: 140px;
   height: 60%;
-  background: radial-gradient(circle, rgba(139, 92, 246, 0.3), transparent 70%);
-  filter: blur(18px);
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.27), transparent 70%);
 }
 
 .dev-portrait-cutout {
@@ -173,7 +170,6 @@
   height: 96%;
   object-fit: contain;
   object-position: center bottom;
-  filter: drop-shadow(0 12px 28px rgba(0, 0, 0, 0.75));
   display: block;
 }
 
@@ -307,7 +303,6 @@
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
   padding: 36px;
-  backdrop-filter: blur(14px);
   display: flex;
   flex-direction: column;
   gap: 28px;
@@ -470,7 +465,6 @@
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
   padding: 28px;
-  backdrop-filter: blur(12px);
 }
 
 .dev-panel-wide {

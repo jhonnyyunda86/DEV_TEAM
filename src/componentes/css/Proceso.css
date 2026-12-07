@@ -32,7 +32,6 @@
   border-radius: var(--radius-md);
   padding: 24px 20px;
   transition: all var(--transition-fast);
-  backdrop-filter: blur(8px);
 }
 
 .proceso-step:hover {

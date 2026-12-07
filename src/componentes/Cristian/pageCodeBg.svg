@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440">
+  <!-- Transparent seamless tile: no background rect or clipped gradients so there are ZERO seams -->
+  <g font-family="Consolas, 'JetBrains Mono', 'Fira Code', monospace" font-size="12.5" opacity="0.24">
+    <text x="20" y="32"><tspan fill="#c084fc">Route::middleware</tspan>(<tspan fill="#34d399">['auth:sanctum', 'role:admin']</tspan>)-&gt;<tspan fill="#00e5ff">group</tspan>(<tspan fill="#c084fc">function</tspan> () {</text>
+    <text x="42" y="56"><tspan fill="#38bdf8">Route::resource</tspan>(<tspan fill="#34d399">'/productos'</tspan>, <tspan fill="#fbbf24">PowerNetController::class</tspan>);</text>
+    <text x="42" y="80"><tspan fill="#38bdf8">Route::get</tspan>(<tspan fill="#34d399">'/sst/indicadores'</tspan>, [<tspan fill="#fbbf24">DashboardController::class</tspan>, <tspan fill="#34d399">'charts'</tspan>]);</text>
+    <text x="20" y="104">});</text>
+
+    <text x="24" y="144"><tspan fill="#64748b">// DBML · PowerNet Schema (19 tables)</tspan>   <tspan fill="#00e5ff">$</tspan> <tspan fill="#34d399">php artisan migrate --seed</tspan></text>
+    <text x="24" y="168"><tspan fill="#c084fc">Table</tspan> <tspan fill="#00e5ff">productos_electricos</tspan> { <tspan fill="#38bdf8">id</tspan> <tspan fill="#fbbf24">bigint</tspan> <tspan fill="#34d399">[pk]</tspan>, <tspan fill="#38bdf8">precio</tspan> <tspan fill="#fbbf24">decimal</tspan> }</text>
+    <text x="24" y="192"><tspan fill="#c084fc">SELECT</tspan> <tspan fill="#38bdf8">r.nombre</tspan>, <tspan fill="#fbbf24">COUNT</tspan>(i.id) <tspan fill="#c084fc">FROM</tspan> <tspan fill="#00e5ff">reportes_sst</tspan> i <tspan fill="#c084fc">JOIN</tspan> roles r;</text>
+
+    <text x="20" y="236"><tspan fill="#c084fc">export const</tspan> <tspan fill="#00e5ff">cristian</tspan> = {</text>
+    <text x="42" y="260"><tspan fill="#38bdf8">role</tspan>: <tspan fill="#34d399">'Full Stack Junior · Backend Laravel'</tspan>,</text>
+    <text x="42" y="284"><tspan fill="#38bdf8">stack</tspan>: [<tspan fill="#34d399">'Laravel'</tspan>, <tspan fill="#34d399">'PHP'</tspan>, <tspan fill="#34d399">'MySQL'</tspan>, <tspan fill="#34d399">'React'</tspan>, <tspan fill="#34d399">'Flutter'</tspan>],</text>
+    <text x="42" y="308"><tspan fill="#38bdf8">security</tspan>: <tspan fill="#34d399">'Cisco Cybersecurity 360'</tspan>, <tspan fill="#38bdf8">location</tspan>: <tspan fill="#34d399">'Huila, CO'</tspan></text>
+    <text x="20" y="332">};</text>
+
+    <text x="24" y="374"><tspan fill="#c084fc">class</tspan> <tspan fill="#fbbf24">BarberiaApp</tspan> <tspan fill="#c084fc">extends</tspan> <tspan fill="#38bdf8">StatelessWidget</tspan> { <tspan fill="#64748b">// Flutter · Dart</tspan></text>
+    <text x="46" y="398"><tspan fill="#c084fc">Future&lt;void&gt;</tspan> <tspan fill="#00e5ff">agendarCita</tspan>(DateTime fecha) <tspan fill="#c084fc">async</tspan> =&gt; <tspan fill="#34d399">api.book(fecha)</tspan>;</text>
+    <text x="24" y="422">} <tspan fill="#64748b">// git push origin main · status: ready</tspan></text>
+  </g>
+</svg>

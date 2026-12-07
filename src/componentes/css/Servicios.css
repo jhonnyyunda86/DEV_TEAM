@@ -19,7 +19,6 @@
   transition: all var(--transition-normal);
   position: relative;
   overflow: hidden;
-  backdrop-filter: blur(12px);
 }
 
 /* Línea superior con gradiente sutil */

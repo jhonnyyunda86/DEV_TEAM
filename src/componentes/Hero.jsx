@@ -84,6 +84,7 @@ const Hero = ({ general }) => {
                 src={equipoImg}
                 alt="Equipo de desarrollo de software"
                 className="hero-visual-img"
+                decoding="async"
               />
 
               <div className="hero-badge-top">

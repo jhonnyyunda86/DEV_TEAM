@@ -1,0 +1,841 @@
+/* ==========================================================================
+   ESTILOS EXCLUSIVOS DEL APARTADO DE CRISTIAN
+   Encapsulado bajo .cristian-profile-scope para no afectar otros perfiles.
+   ========================================================================== */
+
+.cristian-profile-scope .dev-switcher,
+.cristian-profile-scope .dev-bottom-nav,
+.cristian-profile-scope .dev-showcase-actions a[href*="linkedin.com"] {
+  display: none;
+}
+
+/* --- Fondo de código continuo de lado a lado (sin líneas ni cortes) --- */
+.cristian-profile-scope .dev-profile-page {
+  position: relative;
+}
+
+.cristian-profile-scope .dev-profile-page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('./pageCodeBg.svg');
+  background-repeat: repeat;
+  background-position: top left;
+  background-size: 680px 440px;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.cristian-profile-scope .dev-profile-page > .container {
+  position: relative;
+  z-index: 2;
+}
+
+.cristian-profile-scope .dev-showcase-info {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    150deg,
+    rgba(8, 15, 31, 0.74) 0%,
+    rgba(11, 20, 40, 0.68) 100%
+  );
+  border: 1px solid rgba(0, 229, 255, 0.25);
+  border-left: 3px solid var(--cyan-primary);
+  border-radius: var(--radius-lg);
+  padding: 28px 30px;
+  box-shadow:
+    0 18px 40px rgba(0, 0, 0, 0.45),
+    0 0 28px rgba(0, 229, 255, 0.1);
+}
+
+.cristian-profile-scope .dev-tech-terminal {
+  background: rgba(6, 13, 28, 0.88);
+  border-color: rgba(0, 229, 255, 0.28);
+}
+
+/* --- Fondo tipo editor de código detrás del retrato de Cristian --- */
+.cristian-profile-scope .dev-portrait-frame {
+  border-color: rgba(0, 229, 255, 0.32);
+  box-shadow:
+    -12px 0 34px rgba(0, 229, 255, 0.18),
+    12px 0 34px rgba(139, 92, 246, 0.2),
+    0 22px 46px rgba(0, 0, 0, 0.65);
+}
+
+.cristian-profile-scope .dev-portrait-backdrop {
+  background: url('./portraitCodeBg.svg') center top / cover no-repeat;
+}
+
+.cristian-profile-scope .dev-portrait-grid {
+  opacity: 0.2;
+}
+
+.cristian-profile-scope .dev-portrait-light-left {
+  background: radial-gradient(circle, rgba(0, 229, 255, 0.22), transparent 68%);
+}
+
+.cristian-profile-scope .dev-portrait-light-right {
+  background: radial-gradient(circle, rgba(139, 92, 246, 0.24), transparent 68%);
+}
+
+.cristian-profile-scope .dev-portrait-cutout {
+  height: 92%;
+}
+
+.cristian-profile-scope .dev-portrait-fade {
+  height: 24%;
+  background: linear-gradient(
+    to top,
+    rgba(6, 11, 23, 0.96) 0%,
+    rgba(6, 11, 23, 0.55) 55%,
+    transparent 100%
+  );
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding-bottom: 12px;
+}
+
+.cristian-profile-scope .dev-portrait-fade::after {
+  content: '<FullStack dev="Laravel · SQL · React · Flutter" />';
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--cyan-primary);
+  background: rgba(6, 13, 28, 0.88);
+  border: 1px solid rgba(0, 229, 255, 0.3);
+  border-radius: var(--radius-pill);
+  padding: 4px 12px;
+  letter-spacing: 0.02em;
+}
+
+.cristian-profile-scope .dev-panel {
+  contain: layout style;
+}
+
+/* --- Terminal Interactiva --- */
+.cristian-terminal-window {
+  background: #050b18;
+  border: 1px solid rgba(0, 229, 255, 0.26);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.45);
+}
+
+.cristian-terminal-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 10px 14px;
+  background: rgba(11, 20, 40, 0.92);
+  border-bottom: 1px solid rgba(56, 189, 248, 0.16);
+}
+
+.cristian-terminal-dots {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.cristian-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+}
+
+.cristian-dot-red { background: #ff5f56; }
+.cristian-dot-yellow { background: #ffbd2e; }
+.cristian-dot-green { background: #27c93f; }
+
+.cristian-terminal-title {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  color: var(--text-muted);
+  margin-left: 6px;
+}
+
+.cristian-terminal-cmds {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.cristian-cmd-chip {
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(0, 229, 255, 0.25);
+  background: rgba(0, 229, 255, 0.08);
+  color: var(--cyan-primary);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.cristian-cmd-chip:hover,
+.cristian-cmd-chip.active {
+  background: rgba(0, 229, 255, 0.2);
+  border-color: var(--cyan-primary);
+}
+
+.cristian-terminal-body {
+  padding: 16px 18px;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  line-height: 1.65;
+  color: #cbd5e1;
+  min-height: 155px;
+}
+
+.cristian-terminal-prompt-line {
+  color: var(--emerald-accent);
+  margin-bottom: 8px;
+}
+
+.cristian-terminal-prompt-line span {
+  color: var(--text-bright);
+}
+
+.cristian-terminal-output {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  margin-bottom: 12px;
+}
+
+.cristian-terminal-output li {
+  color: #cbd5e1;
+}
+
+.cristian-terminal-key {
+  color: var(--cyan-primary);
+  font-weight: 700;
+}
+
+.cristian-terminal-input-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-top: 1px solid rgba(56, 189, 248, 0.14);
+  padding-top: 10px;
+}
+
+.cristian-terminal-prefix {
+  color: var(--cyan-primary);
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cristian-terminal-input {
+  flex: 1;
+  background: transparent;
+  border: none;
+  outline: none;
+  color: var(--text-bright);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+}
+
+.cristian-terminal-input::placeholder {
+  color: #64748b;
+}
+
+/* --- Proyectos Destacados con Stack, Detalles y Enlace --- */
+.cristian-projects-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.cristian-project-card {
+  background: rgba(9, 17, 34, 0.86);
+  border: 1px solid rgba(56, 189, 248, 0.16);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.cristian-project-card:hover {
+  border-color: var(--cyan-primary);
+  transform: translateY(-2px);
+}
+
+.cristian-project-role {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--amber-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.cristian-project-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--text-bright);
+  line-height: 1.3;
+}
+
+.cristian-project-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.55;
+  flex: 1;
+}
+
+.cristian-project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.cristian-project-tag {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--cyan-primary);
+  background: rgba(0, 229, 255, 0.08);
+  border: 1px solid rgba(0, 229, 255, 0.22);
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+}
+
+.cristian-project-actions {
+  margin-top: 8px;
+  padding-top: 10px;
+  border-top: 1px solid rgba(56, 189, 248, 0.12);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.cristian-project-detail-btn {
+  background: rgba(0, 229, 255, 0.12);
+  border: 1px solid rgba(0, 229, 255, 0.35);
+  color: var(--cyan-primary);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.cristian-project-detail-btn:hover {
+  background: var(--cyan-primary);
+  color: #040914;
+}
+
+.cristian-project-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  transition: color var(--transition-fast);
+}
+
+.cristian-project-link:hover {
+  color: var(--text-bright);
+}
+
+/* --- Modal de Detalle de Proyecto --- */
+.cristian-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(4, 9, 20, 0.84);
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.cristian-modal-card {
+  width: 100%;
+  max-width: 620px;
+  background: #0a1428;
+  border: 1px solid rgba(0, 229, 255, 0.35);
+  border-radius: var(--radius-lg);
+  padding: 26px 28px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.7);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-height: 90vh;
+  overflow-y: auto;
+}
+
+.cristian-modal-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cristian-modal-close {
+  background: rgba(148, 163, 184, 0.12);
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  color: var(--text-bright);
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 1rem;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.cristian-modal-close:hover {
+  border-color: var(--cyan-primary);
+  color: var(--cyan-primary);
+}
+
+.cristian-modal-subtitle {
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: var(--cyan-primary);
+  text-transform: uppercase;
+  margin-bottom: 4px;
+}
+
+.cristian-modal-list {
+  margin-left: 18px;
+  color: #cbd5e1;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cristian-modal-live-box {
+  background: rgba(6, 13, 28, 0.85);
+  border: 1px solid rgba(0, 229, 255, 0.22);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.cristian-modal-live-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.cristian-modal-repo-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 16px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(56, 189, 248, 0.35);
+  background: rgba(15, 25, 46, 0.85);
+  color: var(--text-bright);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 600;
+  transition: border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.cristian-modal-repo-btn:hover {
+  border-color: var(--cyan-primary);
+  color: var(--cyan-primary);
+}
+
+.cristian-modal-hint {
+  font-size: 0.78rem;
+  color: var(--text-muted);
+}
+
+.cristian-modal-footer {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding-top: 12px;
+  border-top: 1px solid rgba(56, 189, 248, 0.15);
+}
+
+/* --- Qué Puedo Construir --- */
+.cristian-build-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.cristian-build-card {
+  background: rgba(9, 17, 34, 0.84);
+  border: 1px solid rgba(56, 189, 248, 0.15);
+  border-radius: var(--radius-md);
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.cristian-build-card:hover {
+  border-color: var(--cyan-primary);
+  transform: translateY(-2px);
+}
+
+.cristian-build-num {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--cyan-primary);
+}
+
+.cristian-build-title {
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: var(--text-bright);
+  line-height: 1.3;
+}
+
+.cristian-build-desc {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+}
+
+/* --- Formación y Certificaciones --- */
+.cristian-edu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.cristian-edu-card {
+  background: rgba(9, 17, 34, 0.85);
+  border: 1px solid rgba(56, 189, 248, 0.16);
+  border-left: 3px solid var(--cyan-primary);
+  border-radius: var(--radius-md);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.cristian-edu-badge {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--emerald-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.cristian-edu-title {
+  font-size: 0.98rem;
+  font-weight: 700;
+  color: var(--text-bright);
+  line-height: 1.35;
+}
+
+.cristian-edu-place {
+  font-size: 0.84rem;
+  color: var(--text-muted);
+  line-height: 1.45;
+}
+
+.cristian-certs-box {
+  background: rgba(9, 17, 34, 0.78);
+  border: 1px solid rgba(56, 189, 248, 0.14);
+  border-radius: var(--radius-md);
+  padding: 14px 16px;
+}
+
+.cristian-certs-label {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  color: var(--amber-primary);
+  margin-bottom: 10px;
+}
+
+.cristian-certs-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cristian-cert-pill {
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: var(--text-main);
+  background: rgba(0, 229, 255, 0.08);
+  border: 1px solid rgba(0, 229, 255, 0.22);
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+}
+
+/* --- Stack Tecnológico con Filtros Interactivos --- */
+.cristian-panel-top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.cristian-panel-top .dev-panel-header {
+  margin-bottom: 0;
+}
+
+.cristian-filter-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cristian-filter-btn {
+  padding: 6px 13px;
+  border-radius: var(--radius-pill);
+  border: 1px solid var(--border-subtle);
+  background: rgba(9, 17, 34, 0.78);
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: border-color var(--transition-fast), color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.cristian-filter-btn:hover {
+  border-color: var(--border-hover);
+  color: var(--text-bright);
+}
+
+.cristian-filter-btn.active {
+  background: rgba(0, 229, 255, 0.14);
+  border-color: var(--cyan-primary);
+  color: var(--cyan-primary);
+}
+
+.cristian-tech-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.cristian-tech-card {
+  background: rgba(9, 17, 34, 0.82);
+  border: 1px solid rgba(56, 189, 248, 0.14);
+  border-radius: var(--radius-md);
+  padding: 13px 15px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  transition: border-color var(--transition-fast);
+}
+
+.cristian-tech-card:hover {
+  border-color: rgba(0, 229, 255, 0.42);
+}
+
+.cristian-tech-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cristian-tech-name {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--text-bright);
+}
+
+.cristian-tech-cat {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--amber-primary);
+  background: rgba(255, 140, 56, 0.1);
+  border: 1px solid rgba(255, 140, 56, 0.25);
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  white-space: nowrap;
+}
+
+.cristian-tech-note {
+  font-size: 0.79rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+/* --- Contacto Directo + Botón Copiar + CV --- */
+.cristian-contact-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.cristian-contact-card {
+  background: rgba(9, 17, 34, 0.84);
+  border: 1px solid rgba(56, 189, 248, 0.16);
+  border-radius: var(--radius-md);
+  padding: 15px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 8px;
+  transition: border-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.cristian-contact-card:hover {
+  border-color: var(--cyan-primary);
+  transform: translateY(-2px);
+}
+
+.cristian-contact-card-wa {
+  border-color: rgba(52, 211, 153, 0.35);
+}
+
+.cristian-contact-card-wa:hover {
+  border-color: var(--emerald-accent);
+}
+
+.cristian-contact-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.cristian-contact-label {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--cyan-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.cristian-contact-card-wa .cristian-contact-label {
+  color: var(--emerald-accent);
+}
+
+.cristian-contact-value {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-bright);
+  word-break: break-word;
+}
+
+.cristian-copy-btn {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 9px;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  background: rgba(0, 229, 255, 0.08);
+  color: var(--cyan-primary);
+  cursor: pointer;
+  transition: background-color var(--transition-fast), border-color var(--transition-fast), color var(--transition-fast);
+}
+
+.cristian-copy-btn:hover {
+  background: rgba(0, 229, 255, 0.2);
+}
+
+.cristian-copy-btn.copied {
+  border-color: var(--emerald-accent);
+  background: rgba(52, 211, 153, 0.16);
+  color: var(--emerald-accent);
+}
+
+.cristian-cv-bar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  background: rgba(9, 17, 34, 0.85);
+  border: 1px solid rgba(0, 229, 255, 0.24);
+  border-radius: var(--radius-md);
+  padding: 16px 20px;
+}
+
+.cristian-cv-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.cristian-cv-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--text-bright);
+}
+
+.cristian-cv-sub {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+}
+
+.cristian-cv-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: var(--radius-pill);
+  background: linear-gradient(135deg, #00e5ff 0%, #0284c7 100%);
+  color: #040914;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 700;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.cristian-cv-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 229, 255, 0.4);
+}
+
+/* --- Responsivo --- */
+@media (max-width: 960px) {
+  .cristian-projects-grid,
+  .cristian-build-grid,
+  .cristian-tech-grid,
+  .cristian-contact-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .cristian-profile-scope .dev-showcase-info {
+    padding: 20px 18px;
+  }
+
+  .cristian-projects-grid,
+  .cristian-build-grid,
+  .cristian-edu-grid,
+  .cristian-tech-grid,
+  .cristian-contact-grid {
+    grid-template-columns: 1fr;
+  }
+}

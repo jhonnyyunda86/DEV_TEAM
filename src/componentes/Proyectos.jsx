@@ -46,6 +46,8 @@ const Proyectos = ({ proyectos, categorias }) => {
                     src={proyecto.imagen}
                     alt={proyecto.titulo}
                     className="proyecto-img"
+                    loading="lazy"
+                    decoding="async"
                   />
                 ) : (
                   <div className="preview-badge">[CAPTURA DEL PROYECTO]</div>

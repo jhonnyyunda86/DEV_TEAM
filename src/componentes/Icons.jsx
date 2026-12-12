@@ -1,7 +1,63 @@
 import React from 'react';
 
+// Logo oficial de DevTeam (emblema hexagonal con brackets de código)
+export const DevTeamLogo = ({ size = 34 }) => (
+  <svg width={size} height={size} viewBox="0 0 64 64" fill="none" aria-hidden="true">
+    <defs>
+      <linearGradient id="dtLogoBg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stopColor="#0f172a" />
+        <stop offset="100%" stopColor="#1e293b" />
+      </linearGradient>
+      <linearGradient id="dtLogoStroke" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stopColor="#38bdf8" />
+        <stop offset="55%" stopColor="#2563eb" />
+        <stop offset="100%" stopColor="#818cf8" />
+      </linearGradient>
+      <linearGradient id="dtLogoAccent" x1="16" y1="18" x2="48" y2="46" gradientUnits="userSpaceOnUse">
+        <stop offset="0%" stopColor="#7dd3fc" />
+        <stop offset="100%" stopColor="#38bdf8" />
+      </linearGradient>
+    </defs>
+    <path
+      d="M32 4L55 17.5V46.5L32 60L9 46.5V17.5L32 4Z"
+      fill="url(#dtLogoBg)"
+      stroke="url(#dtLogoStroke)"
+      strokeWidth="2.8"
+      strokeLinejoin="round"
+    />
+    <path
+      d="M32 10L49.5 20.2V43.8L32 54L14.5 43.8V20.2L32 10Z"
+      stroke="#38bdf8"
+      strokeOpacity="0.22"
+      strokeWidth="1.2"
+      strokeLinejoin="round"
+    />
+    <path
+      d="M25 23L16.5 32L25 41"
+      stroke="url(#dtLogoAccent)"
+      strokeWidth="3.2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <path
+      d="M39 23L47.5 32L39 41"
+      stroke="url(#dtLogoAccent)"
+      strokeWidth="3.2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    />
+    <path
+      d="M34.5 21L29.5 43"
+      stroke="#818cf8"
+      strokeWidth="3"
+      strokeLinecap="round"
+    />
+    <circle cx="32" cy="14" r="2.3" fill="#10b981" />
+  </svg>
+);
+
 // Logo inspirado en el nodo cuántico del banner de referencia
-export const TechNodesLogo = ({ size = 26, color = "#00e5ff" }) => (
+export const TechNodesLogo = ({ size = 26, color = "#38bdf8" }) => (
   <svg width={size} height={size} viewBox="0 0 28 28" fill="none">
     <circle cx="14" cy="14" r="3.5" fill={color} />
     <circle cx="5" cy="9" r="2.5" fill={color} />

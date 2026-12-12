@@ -31,7 +31,7 @@ const Contacto = ({ contactoInfo }) => {
   };
 
   return (
-    <section id="contacto" className="contacto-section">
+    <section id="contacto" className="contacto-section code-watermark-section">
       <div className="container">
         <span className="section-tag">
           <span>05 / contacto</span>

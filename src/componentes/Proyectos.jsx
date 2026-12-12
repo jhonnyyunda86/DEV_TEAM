@@ -41,6 +41,9 @@ const Proyectos = ({ proyectos, categorias }) => {
           {filteredProyectos?.map((proyecto) => (
             <article key={proyecto.id} className="proyecto-card">
               <div className="proyecto-preview">
+                {proyecto.autor && (
+                  <span className="proyecto-author-badge">{proyecto.autor}</span>
+                )}
                 {proyecto.imagen ? (
                   <img
                     src={proyecto.imagen}
@@ -50,7 +53,19 @@ const Proyectos = ({ proyectos, categorias }) => {
                     decoding="async"
                   />
                 ) : (
-                  <div className="preview-badge">[CAPTURA DEL PROYECTO]</div>
+                  <div
+                    className="proyecto-cover-custom"
+                    style={{ background: proyecto.coverAccent }}
+                  >
+                    <pre className="proyecto-cover-code" aria-hidden="true">
+                      {proyecto.coverCode}
+                    </pre>
+                    <div className="proyecto-cover-footer">
+                      <span className="proyecto-cover-badge">
+                        {proyecto.coverLabel || proyecto.titulo}
+                      </span>
+                    </div>
+                  </div>
                 )}
                 <span className="preview-overlay-badge">{proyecto.categoria}</span>
               </div>
@@ -72,7 +87,7 @@ const Proyectos = ({ proyectos, categorias }) => {
                   onClick={() => setSelectedProject(proyecto)}
                 >
                   <span>Ver caso de estudio</span>
-                  <ArrowRightIcon size={16} color="#00e5ff" />
+                  <ArrowRightIcon size={16} color="#38bdf8" />
                 </button>
               </div>
             </article>

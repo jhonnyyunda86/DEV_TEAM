@@ -1,35 +1,35 @@
 /* ==========================================================================
-   ESTILOS GLOBALES - DISEÑO TECH FUTURISTA & VIBRANTE
-   Inspirado en estética Cyber Tech / Dual Lighting (Cyan & Amber)
+   ESTILOS GLOBALES - DISEÑO SOFTWARE ENGINEERING PROFESIONAL
+   Paleta refinada: Obsidian Slate, Electric Sky, Indigo & Muted Emerald
    ========================================================================== */
 
 :root {
-  /* Fondo moderno (no oscuro plano, sino navy profundo con luz ambiental) */
-  --bg-primary: #080d1a;
-  --bg-surface: #0e172a;
-  --bg-card: rgba(15, 25, 46, 0.88);
-  --bg-card-hover: rgba(22, 36, 66, 0.95);
-  --bg-glass: rgba(15, 23, 42, 0.65);
-  --bg-input: #0b1222;
+  /* Superficies profundas y limpias */
+  --bg-primary: #060a13;
+  --bg-surface: #0b1120;
+  --bg-card: rgba(13, 20, 36, 0.86);
+  --bg-card-hover: rgba(18, 28, 50, 0.94);
+  --bg-glass: rgba(11, 17, 32, 0.72);
+  --bg-input: #090f1d;
 
-  /* Acentos vibrantes (inspirados en el diseño de referencia) */
-  --cyan-primary: #00e5ff;
-  --cyan-glow: #38bdf8;
-  --cyan-deep: #0284c7;
-  --amber-primary: #ff8c38;
+  /* Acentos corporativos y tecnológicos refinados */
+  --cyan-primary: #38bdf8;
+  --cyan-glow: #60a5fa;
+  --cyan-deep: #2563eb;
+  --amber-primary: #f59e0b;
   --amber-glow: #fbbf24;
   --purple-accent: #818cf8;
-  --emerald-accent: #34d399;
+  --emerald-accent: #10b981;
 
-  /* Bordes de alta tecnología */
-  --border-subtle: rgba(56, 189, 248, 0.15);
-  --border-hover: rgba(0, 229, 255, 0.45);
-  --border-glow: rgba(0, 229, 255, 0.35);
-  --border-amber: rgba(255, 140, 56, 0.4);
+  /* Bordes sutiles y nítidos */
+  --border-subtle: rgba(148, 163, 184, 0.14);
+  --border-hover: rgba(56, 189, 248, 0.42);
+  --border-glow: rgba(56, 189, 248, 0.28);
+  --border-amber: rgba(245, 158, 11, 0.35);
 
-  /* Textos */
-  --text-main: #f8fafc;
-  --text-bright: #ffffff;
+  /* Textos con excelente contraste */
+  --text-main: #e2e8f0;
+  --text-bright: #f8fafc;
   --text-muted: #94a3b8;
   --text-dim: #64748b;
 
@@ -61,18 +61,43 @@ html {
 
 body {
   background-color: var(--bg-primary);
-  /* Malla ambiental con gradientes radiales luminosos (menos negro, más vida y color) */
-  background-image: 
-    radial-gradient(circle at 15% 15%, rgba(0, 229, 255, 0.12) 0%, transparent 45%),
-    radial-gradient(circle at 85% 25%, rgba(255, 140, 56, 0.10) 0%, transparent 40%),
-    radial-gradient(circle at 50% 65%, rgba(99, 102, 241, 0.08) 0%, transparent 50%),
-    radial-gradient(circle at 80% 85%, rgba(0, 229, 255, 0.09) 0%, transparent 45%);
+  /* Iluminación ambiental discreta y elegante */
+  background-image:
+    radial-gradient(ellipse 65% 45% at 15% 10%, rgba(56, 189, 248, 0.08) 0%, transparent 60%),
+    radial-gradient(ellipse 55% 40% at 85% 22%, rgba(99, 102, 241, 0.09) 0%, transparent 58%),
+    radial-gradient(ellipse 50% 45% at 50% 70%, rgba(37, 99, 235, 0.06) 0%, transparent 60%),
+    radial-gradient(ellipse 45% 40% at 82% 88%, rgba(16, 185, 129, 0.05) 0%, transparent 55%);
   color: var(--text-main);
   font-family: var(--font-sans);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
+}
+
+/* Fondo sutil de código en secciones clave (muy poco visible) */
+.code-watermark-section {
+  position: relative;
+  overflow: hidden;
+}
+
+.code-watermark-section::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: url('./subtleCodeBg.svg');
+  background-repeat: repeat;
+  background-size: 760px 460px;
+  opacity: 0.55;
+  pointer-events: none;
+  z-index: 0;
+  -webkit-mask-image: radial-gradient(ellipse 85% 75% at 50% 50%, rgba(0, 0, 0, 0.85) 0%, transparent 100%);
+  mask-image: radial-gradient(ellipse 85% 75% at 50% 50%, rgba(0, 0, 0, 0.85) 0%, transparent 100%);
+}
+
+.code-watermark-section > .container {
+  position: relative;
+  z-index: 2;
 }
 
 ::selection {

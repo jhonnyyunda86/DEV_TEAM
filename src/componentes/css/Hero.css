@@ -7,22 +7,22 @@
 /* Ambient glow blobs */
 .hero-glow-cyan {
   position: absolute;
-  top: 15%;
-  left: 5%;
-  width: 500px;
-  height: 500px;
-  background: radial-gradient(circle, rgba(0, 229, 255, 0.16) 0%, transparent 68%);
+  top: 10%;
+  left: 4%;
+  width: 520px;
+  height: 520px;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.12) 0%, transparent 68%);
   pointer-events: none;
   z-index: 0;
 }
 
 .hero-glow-amber {
   position: absolute;
-  top: 25%;
-  right: 5%;
-  width: 550px;
-  height: 550px;
-  background: radial-gradient(circle, rgba(255, 140, 56, 0.14) 0%, transparent 68%);
+  top: 22%;
+  right: 4%;
+  width: 540px;
+  height: 540px;
+  background: radial-gradient(circle, rgba(99, 102, 241, 0.12) 0%, transparent 68%);
   pointer-events: none;
   z-index: 0;
 }
@@ -48,6 +48,13 @@
   gap: 12px;
   margin-bottom: 20px;
   flex-wrap: wrap;
+}
+
+.hero-logo-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  filter: drop-shadow(0 0 12px rgba(56, 189, 248, 0.35));
 }
 
 .hero-tag-text {
@@ -76,7 +83,7 @@
 }
 
 .hero-main-title span.gradient-text {
-  background: linear-gradient(135deg, #ffffff 10%, #38bdf8 60%, #00e5ff 100%);
+  background: linear-gradient(135deg, #f8fafc 15%, #60a5fa 65%, #38bdf8 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
 }
@@ -149,16 +156,16 @@
 }
 
 .btn-hero-primary {
-  background: linear-gradient(135deg, #00e5ff 0%, #0284c7 100%);
-  color: #040914;
+  background: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%);
+  color: #f8fafc;
   font-weight: 700;
   font-size: 0.95rem;
   padding: 13px 30px;
   border-radius: var(--radius-pill);
-  border: 1px solid rgba(255, 255, 255, 0.3);
+  border: 1px solid rgba(255, 255, 255, 0.22);
   cursor: pointer;
   transition: all var(--transition-fast);
-  box-shadow: 0 4px 18px rgba(0, 229, 255, 0.4);
+  box-shadow: 0 6px 20px rgba(37, 99, 235, 0.4);
   text-decoration: none;
   display: inline-flex;
   align-items: center;
@@ -167,18 +174,18 @@
 
 .btn-hero-primary:hover {
   transform: translateY(-2px);
-  box-shadow: 0 6px 26px rgba(0, 229, 255, 0.65);
-  filter: brightness(1.1);
+  box-shadow: 0 10px 28px rgba(56, 189, 248, 0.45);
+  filter: brightness(1.08);
 }
 
 .btn-hero-secondary {
-  background: rgba(14, 23, 42, 0.86);
+  background: rgba(13, 20, 36, 0.85);
   color: var(--text-bright);
   font-weight: 600;
   font-size: 0.95rem;
   padding: 13px 28px;
   border-radius: var(--radius-pill);
-  border: 1px solid rgba(56, 189, 248, 0.35);
+  border: 1px solid rgba(148, 163, 184, 0.28);
   cursor: pointer;
   transition: all var(--transition-fast);
   text-decoration: none;
@@ -188,9 +195,9 @@
 }
 
 .btn-hero-secondary:hover {
-  border-color: var(--amber-primary);
+  border-color: var(--cyan-primary);
   color: #ffffff;
-  background: rgba(255, 140, 56, 0.12);
+  background: rgba(56, 189, 248, 0.12);
   transform: translateY(-2px);
 }
 

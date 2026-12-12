@@ -1,5 +1,5 @@
 import React from 'react';
-import { Rotate360Icon, ExpandIcon } from './Icons';
+import { DevTeamLogo, Rotate360Icon, ExpandIcon } from './Icons';
 import equipoImg from '../img/equipo_sin_fondo.png';
 import './css/Hero.css';
 
@@ -16,7 +16,7 @@ const Hero = ({ general }) => {
   } = general || {};
 
   return (
-    <section id="inicio" className="hero-section">
+    <section id="inicio" className="hero-section code-watermark-section">
       {/* Luces ambientales en degradado (Cyan & Amber) */}
       <div className="hero-glow-cyan"></div>
       <div className="hero-glow-amber"></div>
@@ -25,6 +25,9 @@ const Hero = ({ general }) => {
         {/* Columna Izquierda: Mensaje y CTA */}
         <div className="hero-content">
           <div className="hero-header-tag">
+            <span className="hero-logo-badge">
+              <DevTeamLogo size={30} />
+            </span>
             <span className="hero-tag-text">{heroTag}</span>
             <span className="hero-stripes-accent">{"//////"}</span>
           </div>
@@ -40,7 +43,7 @@ const Hero = ({ general }) => {
           <div className="hero-feature-chips">
             <div className="feature-chip-card">
               <div className="chip-header">
-                <Rotate360Icon size={18} color="#00e5ff" />
+                <Rotate360Icon size={18} color="#38bdf8" />
                 <span>360° Full-Stack</span>
               </div>
               <p className="chip-text">
@@ -50,8 +53,8 @@ const Hero = ({ general }) => {
 
             <div className="feature-chip-card">
               <div className="chip-header">
-                <ExpandIcon size={18} color="#ff8c38" />
-                <span style={{ color: '#ff8c38' }}>Escalabilidad</span>
+                <ExpandIcon size={18} color="#f59e0b" />
+                <span style={{ color: '#f59e0b' }}>Escalabilidad</span>
               </div>
               <p className="chip-text">
                 APIs seguras, arquitecturas MVC limpias y documentación técnica lista para crecer.

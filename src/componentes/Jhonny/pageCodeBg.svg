@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 440" width="680" height="440">
+  <g font-family="Consolas, 'JetBrains Mono', 'Fira Code', monospace" font-size="12.5" opacity="0.16">
+    <text x="20" y="32"><tspan fill="#818cf8">Route::middleware</tspan>(<tspan fill="#10b981">['auth:sanctum', 'role:admin']</tspan>)-&gt;<tspan fill="#38bdf8">group</tspan>(<tspan fill="#818cf8">function</tspan> () {</text>
+    <text x="42" y="56"><tspan fill="#60a5fa">Route::apiResource</tspan>(<tspan fill="#10b981">'/sigmap-aqua/lecturas'</tspan>, <tspan fill="#fbbf24">AquaController::class</tspan>);</text>
+    <text x="42" y="80"><tspan fill="#60a5fa">Route::get</tspan>(<tspan fill="#10b981">'/la-tribu/sync'</tspan>, [<tspan fill="#fbbf24">TribuMobileController::class</tspan>, <tspan fill="#10b981">'feed'</tspan>]);</text>
+    <text x="20" y="104">});</text>
+
+    <text x="24" y="144"><tspan fill="#64748b">// AI Agents Orchestrator · Jhonny Yunda</tspan>   <tspan fill="#38bdf8">$</tspan> <tspan fill="#10b981">php artisan queue:work</tspan></text>
+    <text x="24" y="168"><tspan fill="#818cf8">Table</tspan> <tspan fill="#38bdf8">sigmap_consumos</tspan> { <tspan fill="#60a5fa">id</tspan> <tspan fill="#fbbf24">bigint</tspan> <tspan fill="#10b981">[pk]</tspan>, <tspan fill="#60a5fa">metros_cubicos</tspan> <tspan fill="#fbbf24">decimal</tspan> }</text>
+    <text x="24" y="192"><tspan fill="#818cf8">SELECT</tspan> <tspan fill="#60a5fa">s.codigo</tspan>, <tspan fill="#fbbf24">SUM</tspan>(l.consumo) <tspan fill="#818cf8">FROM</tspan> <tspan fill="#38bdf8">sigmap_lecturas</tspan> l <tspan fill="#818cf8">JOIN</tspan> suscriptores s;</text>
+
+    <text x="20" y="236"><tspan fill="#818cf8">export const</tspan> <tspan fill="#38bdf8">jhonny</tspan> = {</text>
+    <text x="42" y="260"><tspan fill="#60a5fa">role</tspan>: <tspan fill="#10b981">'Full Stack &amp; Backend Developer · PHP / Laravel'</tspan>,</text>
+    <text x="42" y="284"><tspan fill="#60a5fa">projects</tspan>: [<tspan fill="#10b981">'SIGMAP-AQUA'</tspan>, <tspan fill="#10b981">'La Tribu'</tspan>, <tspan fill="#10b981">'Móvil La Tribu'</tspan>],</text>
+    <text x="42" y="308"><tspan fill="#60a5fa">agents</tspan>: <tspan fill="#10b981">'Multi-Agent AI Workflow'</tspan>, <tspan fill="#60a5fa">location</tspan>: <tspan fill="#10b981">'Neiva, Huila · CO'</tspan></text>
+    <text x="20" y="332">};</text>
+
+    <text x="24" y="374"><tspan fill="#818cf8">class</tspan> <tspan fill="#fbbf24">MovilLaTribuApp</tspan> <tspan fill="#818cf8">extends</tspan> <tspan fill="#60a5fa">StatelessWidget</tspan> { <tspan fill="#64748b">// Mobile Sync</tspan></text>
+    <text x="46" y="398"><tspan fill="#818cf8">Future&lt;void&gt;</tspan> <tspan fill="#38bdf8">syncFeed</tspan>(String token) <tspan fill="#818cf8">async</tspan> =&gt; <tspan fill="#10b981">api.fetch('/v1/tribu')</tspan>;</text>
+    <text x="24" y="422">} <tspan fill="#64748b">// git push origin main · status: online</tspan></text>
+  </g>
+</svg>

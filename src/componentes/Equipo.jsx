@@ -24,7 +24,7 @@ const Equipo = ({ miembros, descripcion, onSelectDeveloper }) => {
   };
 
   return (
-    <section id="equipo" className="equipo-section">
+    <section id="equipo" className="equipo-section code-watermark-section">
       <div className="container">
         <span className="section-tag">
           <span>03 / equipo</span>

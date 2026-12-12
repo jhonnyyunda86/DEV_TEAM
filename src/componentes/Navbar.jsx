@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { TechNodesLogo, MenuIcon, CloseIcon } from './Icons';
+import { DevTeamLogo, MenuIcon, CloseIcon } from './Icons';
 import './css/Navbar.css';
 
 const Navbar = ({ nombreEquipo = "[NOMBRE DEL EQUIPO]", onNavigateSection }) => {
@@ -30,7 +30,7 @@ const Navbar = ({ nombreEquipo = "[NOMBRE DEL EQUIPO]", onNavigateSection }) => 
           onClick={(e) => handleLinkClick(e, '#inicio')}
         >
           <span className="brand-icon">
-            <TechNodesLogo size={24} color="#00e5ff" />
+            <DevTeamLogo size={34} />
           </span>
           <span className="brand-text">DevTeam</span>
         </a>
@@ -67,7 +67,7 @@ const Navbar = ({ nombreEquipo = "[NOMBRE DEL EQUIPO]", onNavigateSection }) => 
             onClick={toggleMenu}
             aria-label="Abrir menú de navegación"
           >
-            {menuOpen ? <CloseIcon size={24} color="#00e5ff" /> : <MenuIcon size={24} color="#00e5ff" />}
+            {menuOpen ? <CloseIcon size={24} color="#38bdf8" /> : <MenuIcon size={24} color="#38bdf8" />}
           </button>
         </div>
       </div>

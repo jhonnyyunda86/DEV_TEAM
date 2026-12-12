@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="dtBg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="dtStroke" x1="8" y1="4" x2="56" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <linearGradient id="dtAccent" x1="16" y1="18" x2="48" y2="46" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Hexagonal emblem -->
+  <path
+    d="M32 4L55 17.5V46.5L32 60L9 46.5V17.5L32 4Z"
+    fill="url(#dtBg)"
+    stroke="url(#dtStroke)"
+    stroke-width="2.6"
+    stroke-linejoin="round"
+  />
+  <!-- Subtle inner frame -->
+  <path
+    d="M32 10L49.5 20.2V43.8L32 54L14.5 43.8V20.2L32 10Z"
+    stroke="#38bdf8"
+    stroke-opacity="0.22"
+    stroke-width="1.2"
+    stroke-linejoin="round"
+  />
+  <!-- Stylized code brackets < / > -->
+  <path
+    d="M25 23L16.5 32L25 41"
+    stroke="url(#dtAccent)"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M39 23L47.5 32L39 41"
+    stroke="url(#dtAccent)"
+    stroke-width="3.2"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <path
+    d="M34.5 21L29.5 43"
+    stroke="#818cf8"
+    stroke-width="3"
+    stroke-linecap="round"
+  />
+  <!-- Precision status node -->
+  <circle cx="32" cy="14" r="2.2" fill="#10b981"/>
+</svg>

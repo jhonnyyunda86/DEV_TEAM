@@ -2,8 +2,10 @@
   position: sticky;
   top: 0;
   z-index: 100;
-  background-color: rgba(8, 13, 26, 0.95);
-  border-bottom: 1px solid rgba(56, 189, 248, 0.14);
+  background-color: rgba(6, 10, 19, 0.86);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
   width: 100%;
   transition: all var(--transition-normal);
 }
@@ -71,17 +73,17 @@
 }
 
 .btn-talk {
-  background: linear-gradient(135deg, #00e5ff 0%, #0284c7 100%);
-  color: #040914;
+  background: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%);
+  color: #f8fafc;
   font-weight: 700;
-  font-size: 0.86rem;
-  letter-spacing: 0.03em;
-  padding: 8px 22px;
+  font-size: 0.84rem;
+  letter-spacing: 0.04em;
+  padding: 9px 22px;
   border-radius: var(--radius-pill);
-  border: 1px solid rgba(255, 255, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.18);
   cursor: pointer;
   transition: all var(--transition-fast);
-  box-shadow: 0 2px 14px rgba(0, 229, 255, 0.35);
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.35);
   text-decoration: none;
   display: inline-block;
   text-transform: uppercase;
@@ -89,8 +91,8 @@
 
 .btn-talk:hover {
   transform: translateY(-2px);
-  box-shadow: 0 4px 20px rgba(0, 229, 255, 0.6);
-  filter: brightness(1.1);
+  box-shadow: 0 6px 22px rgba(56, 189, 248, 0.45);
+  filter: brightness(1.08);
 }
 
 .mobile-menu-toggle {

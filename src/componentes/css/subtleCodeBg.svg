@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" width="760" height="460">
+  <g font-family="Consolas, 'JetBrains Mono', 'Fira Code', monospace" font-size="12" opacity="0.11">
+    <text x="24" y="34"><tspan fill="#818cf8">const</tspan> <tspan fill="#38bdf8">architecture</tspan> = <tspan fill="#94a3b8">createPlatform</tspan>({ <tspan fill="#60a5fa">env</tspan>: <tspan fill="#34d399">'production'</tspan>, <tspan fill="#60a5fa">region</tspan>: <tspan fill="#34d399">'latam-co'</tspan> });</text>
+    <text x="44" y="58"><tspan fill="#818cf8">Route::middleware</tspan>(<tspan fill="#34d399">['auth:sanctum', 'verified']</tspan>)-&gt;<tspan fill="#38bdf8">prefix</tspan>(<tspan fill="#34d399">'api/v1'</tspan>)-&gt;<tspan fill="#60a5fa">group</tspan>(() =&gt; {</text>
+    <text x="64" y="82"><tspan fill="#38bdf8">Route::apiResource</tspan>(<tspan fill="#34d399">'/sigmap-aqua/lecturas'</tspan>, <tspan fill="#fbbf24">AquaController::class</tspan>);</text>
+    <text x="64" y="106"><tspan fill="#38bdf8">Route::apiResource</tspan>(<tspan fill="#34d399">'/la-tribu/eventos'</tspan>, <tspan fill="#fbbf24">TribuController::class</tspan>);</text>
+    <text x="44" y="130">});</text>
+
+    <text x="24" y="176"><tspan fill="#64748b">// PostgreSQL · Relational Integrity &amp; Analytics</tspan></text>
+    <text x="24" y="200"><tspan fill="#818cf8">SELECT</tspan> <tspan fill="#38bdf8">p.slug</tspan>, <tspan fill="#fbbf24">COUNT</tspan>(u.id) <tspan fill="#818cf8">AS</tspan> <tspan fill="#34d399">active_users</tspan> <tspan fill="#818cf8">FROM</tspan> <tspan fill="#60a5fa">projects</tspan> p</text>
+    <text x="44" y="224"><tspan fill="#818cf8">INNER JOIN</tspan> <tspan fill="#60a5fa">deployments</tspan> d <tspan fill="#818cf8">ON</tspan> d.project_id = p.id <tspan fill="#818cf8">WHERE</tspan> d.status = <tspan fill="#34d399">'healthy'</tspan>;</text>
+
+    <text x="24" y="272"><tspan fill="#818cf8">export async function</tspan> <tspan fill="#38bdf8">syncMobileClient</tspan>(<tspan fill="#94a3b8">payload: SyncRequest</tspan>): <tspan fill="#fbbf24">Promise&lt;Response&gt;</tspan> {</text>
+    <text x="44" y="296"><tspan fill="#818cf8">const</tspan> <tspan fill="#94a3b8">result</tspan> = <tspan fill="#818cf8">await</tspan> <tspan fill="#60a5fa">gateway</tspan>.<tspan fill="#38bdf8">dispatch</tspan>({ ...payload, <tspan fill="#60a5fa">retry</tspan>: <tspan fill="#34d399">3</tspan> });</text>
+    <text x="44" y="320"><tspan fill="#818cf8">return</tspan> { <tspan fill="#60a5fa">ok</tspan>: <tspan fill="#34d399">true</tspan>, <tspan fill="#60a5fa">latencyMs</tspan>: result.elapsed, <tspan fill="#60a5fa">build</tspan>: <tspan fill="#34d399">'v2.4.0'</tspan> };</text>
+    <text x="24" y="344">}</text>
+
+    <text x="24" y="392"><tspan fill="#64748b">$ docker compose up -d --build  # services: api, web, worker, db</tspan></text>
+    <text x="24" y="416"><tspan fill="#38bdf8">&gt;_</tspan> <tspan fill="#34d399">pipeline: passed</tspan> · <tspan fill="#94a3b8">tests: 100%</tspan> · <tspan fill="#64748b">// DevTeam Engineering</tspan></text>
+  </g>
+</svg>

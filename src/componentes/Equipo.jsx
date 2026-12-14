@@ -1,6 +1,6 @@
 import React from 'react';
 import { GithubIcon, LinkedinIcon, ArrowRightIcon } from './Icons';
-import equipoCompletoImg from '../img/equipo_sin_fondo.png';
+import equipoCompletoImg from '../img/equipo_completo.jpg';
 import './css/Equipo.css';
 
 const getDeveloperUrl = (id) => `?dev=${encodeURIComponent(id)}`;

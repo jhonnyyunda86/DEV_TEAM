@@ -1,18 +1,12 @@
 import React from 'react';
 import { DevTeamLogo, Rotate360Icon, ExpandIcon } from './Icons';
-import equipoImg from '../img/equipo_sin_fondo.png';
 import './css/Hero.css';
 
 const Hero = ({ general }) => {
   const {
     heroTag = "// DEV STUDIO · NEIVA - HUILA, COLOMBIA",
     heroTitle = "Construimos software que tu negocio sí va a usar.",
-    heroSubtitle = "Aplicaciones web, sistemas de gestión y APIs a la medida. Desde el análisis de requisitos hasta el despliegue con documentación clara.",
-    terminalStack = [
-      "PHP · Laravel · Python · Django",
-      "MySQL · PostgreSQL · REST APIs",
-      "UML · SRS · historias de usuario"
-    ]
+    heroSubtitle = "Aplicaciones web, sistemas de gestión y APIs a la medida. Desde el análisis de requisitos hasta el despliegue con documentación clara."
   } = general || {};
 
   return (
@@ -79,43 +73,9 @@ const Hero = ({ general }) => {
           </div>
         </div>
 
-        {/* Columna Derecha: Escaparate Visual Tech con doble tono */}
-        <div className="hero-visual-wrapper">
-          <div className="hero-visual-inner">
-            <div className="hero-image-frame tech-frame-corners">
-              <img
-                src={equipoImg}
-                alt="Equipo de desarrollo de software"
-                className="hero-visual-img"
-                decoding="async"
-              />
-
-              <div className="hero-badge-top">
-                <span className="badge-dot"></span>
-                <span>STATUS: OPERACIONAL</span>
-              </div>
-
-              <div className="hero-badge-bottom">
-                <span className="badge-amber-tag">{"// STACK PRINCIPAL"}</span>
-                <span>PHP · Laravel · React · Python</span>
-              </div>
-            </div>
-
-            {/* Terminal interactiva de consola */}
-            <div className="hero-terminal-box">
-              <div className="terminal-header">
-                <span className="terminal-prompt">$</span> equipo --stack
-              </div>
-              <div className="terminal-lines">
-                {terminalStack.map((tech, idx) => (
-                  <div key={idx} className="terminal-line">
-                    <span className="term-check">✓</span>
-                    <span>{tech}</span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
+        {/* Columna Derecha: solo logo sin fondo ni texto */}
+        <div className="hero-brand">
+          <DevTeamLogo size={260} className="hero-brand-mark" />
         </div>
       </div>
     </section>

@@ -183,7 +183,7 @@ export const portfolioData = {
   ],
 
   equipoDescripcion:
-    "[DESCRIPCIÓN CORTA DEL EQUIPO: formación, cómo trabajan juntos y qué los diferencia.]",
+    "Somos un equipo multidisciplinario de desarrolladores en Neiva, Huila, enfocados en construir soluciones web, móviles y backend sólidas, escalables y bien documentadas.",
 
   miembros: [
     jhonnyData,
